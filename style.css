@@ -47,7 +47,12 @@ h2 {
     text-transform: uppercase;
     letter-spacing: .16em;
 }
-h2::after { content: ""; flex: 1; height: 1px; background: #252d3c; }
+h2::after, .sponsor h2::before, .contact h2::before {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: #252d3c;
+}
 .projects { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 article {
     --accent: #ffa12d;
@@ -85,8 +90,18 @@ article:has(a:hover), article:focus-within { border-color: var(--accent); }
 h3 a:hover::after { color: var(--accent); }
 p { margin: 0; color: #b7c1d3; }
 p + p { margin-top: 12px; }
-.sponsorship-note { max-width: 64ch; margin: 32px auto 0; text-align: center; }
-.sponsorship-note a { color: #ffa02c; text-decoration: underline; }
+.sponsor, .contact { margin-top: 32px; }
+.sponsor p { max-width: 64ch; margin-inline: auto; text-align: center; }
+.sponsor a, .contact a { color: #ffa02c; text-decoration: underline; }
+.contact ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px 24px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
 footer { text-align: center; padding: 40px 12px; font-size: 13px; color: #8995ab; }
 @media (max-width: 900px) {
     main { max-width: 600px; }
