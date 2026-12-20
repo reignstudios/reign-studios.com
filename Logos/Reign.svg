@@ -1,0 +1,115 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1408" height="1408" viewBox="0 -125 1408 1408" role="img" aria-labelledby="title desc">
+  <title id="title">Reign</title>
+  <desc id="desc">A saturated orange and gold flame with cobalt circuit wings on a transparent background.</desc>
+  <defs>
+    <linearGradient id="outer-gold" x1="0" y1="130" x2="0" y2="1019" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FBA21C" />
+      <stop offset="0.24" stop-color="#FFB027" />
+      <stop offset="0.46" stop-color="#FFAC25" />
+      <stop offset="0.64" stop-color="#FFA525" />
+      <stop offset="0.8" stop-color="#FB7210" />
+      <stop offset="1" stop-color="#DC4B01" />
+    </linearGradient>
+    <linearGradient id="inner-gold" x1="0" y1="260" x2="0" y2="1019" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FC7003" />
+      <stop offset="0.34" stop-color="#FF8105" />
+      <stop offset="0.61" stop-color="#FA6F03" />
+      <stop offset="0.84" stop-color="#F35B01" />
+      <stop offset="1" stop-color="#DE4A01" />
+    </linearGradient>
+    <linearGradient id="ember" x1="0" y1="372" x2="0" y2="947" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#E04F01" />
+      <stop offset="0.25" stop-color="#E85A02" />
+      <stop offset="0.55" stop-color="#E85100" />
+      <stop offset="0.8" stop-color="#DF4900" />
+      <stop offset="1" stop-color="#D64901" />
+    </linearGradient>
+    <linearGradient id="lower-flame" x1="0" y1="679" x2="0" y2="1027" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#C13D03" />
+      <stop offset="0.35" stop-color="#B23103" />
+      <stop offset="0.68" stop-color="#9E2D08" />
+      <stop offset="1" stop-color="#702617" />
+    </linearGradient>
+    <linearGradient id="lower-tip" x1="0" y1="870" x2="0" y2="1019" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#812906" />
+      <stop offset="0.6" stop-color="#4B2222" />
+      <stop offset="1" stop-color="#37232E" />
+    </linearGradient>
+    <linearGradient id="gold-ring" x1="0" y1="450" x2="0" y2="882" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFAC2A" />
+      <stop offset="0.4" stop-color="#FFA524" />
+      <stop offset="0.76" stop-color="#FF9819" />
+      <stop offset="1" stop-color="#FF9522" />
+    </linearGradient>
+    <linearGradient id="core" x1="0" y1="518" x2="0" y2="820" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#E66202" />
+      <stop offset="0.4" stop-color="#E75802" />
+      <stop offset="0.68" stop-color="#DC4801" />
+      <stop offset="1" stop-color="#C63F02" />
+    </linearGradient>
+    <radialGradient id="core-orb" cx=".50" cy=".56" r=".69" fx=".50" fy=".56">
+      <stop offset="0" stop-color="#FA8F18" />
+      <stop offset="0.54" stop-color="#FE961D" />
+      <stop offset="1" stop-color="#FFB13B" />
+    </radialGradient>
+    <linearGradient id="wing-base" x1="0" y1="294" x2="0" y2="951" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#084A9B" />
+      <stop offset="0.52" stop-color="#00265F" />
+      <stop offset="0.78" stop-color="#05296B" />
+      <stop offset="1" stop-color="#0A3169" />
+    </linearGradient>
+    <linearGradient id="wing-face" x1="0" y1="294" x2="0" y2="705" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0763B9" />
+      <stop offset="0.48" stop-color="#0663C1" />
+      <stop offset="1" stop-color="#055DB7" />
+    </linearGradient>
+    <linearGradient id="wing-stripe" x1="0" y1="415" x2="0" y2="951" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#004397" />
+      <stop offset="0.55" stop-color="#04429F" />
+      <stop offset="1" stop-color="#07316E" />
+    </linearGradient>
+    <linearGradient id="wing-node" x1="0" y1="400" x2="0" y2="563" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#085BB3" />
+      <stop offset="1" stop-color="#0755AA" />
+    </linearGradient>
+    <linearGradient id="pale-dot" x1="0" y1="0" x2=".25" y2="1">
+      <stop offset="0" stop-color="#FFB32A" />
+      <stop offset="1" stop-color="#FCA11B" />
+    </linearGradient>
+    <linearGradient id="orange-dot" x1="0" y1="0" x2=".5" y2="1">
+      <stop offset="0" stop-color="#FF6B14" />
+      <stop offset="1" stop-color="#EF5401" />
+    </linearGradient>
+    <path id="flame-outline" d="M707 129&#10;C687 200 662 249 635 294 C610 334 583 377 563 406&#10;C583 414 600 437 583 475 C563 524 522 563 489 610&#10;C458 654 443 702 443.5 750&#10;C440 822 478 895 532 948 C567 982 616 1001 658 1019&#10;C645 977 613 946 578 915 C531 876 510 838 513 791&#10;C533 824 562 849 600 879 C656 920 688 965 707.5 1029&#10;C727 965 759 920 815 879 C853 849 882 824 902 791&#10;C905 838 884 876 837 915 C802 946 770 977 758 1019&#10;C799 1001 848 982 883 948 C937 895 975 822 971.5 750&#10;C972 702 957 654 926 610 C893 563 852 524 832 475&#10;C815 437 832 414 852 406 C832 377 805 334 780 294&#10;C753 249 728 200 707 129 Z" />
+    <clipPath id="flame-clip">
+      <use xlink:href="#flame-outline" />
+    </clipPath>
+    <g id="left-wing">
+      <path fill="url(#wing-base)" d="M592 294 C530 326 459 386 409 455 C367 511 346 584 350 656&#10;C346 767 410 883 503 952 C451 903 412 830 412 759&#10;C411 685 458 604 509 543 C547 497 581 464 588 440&#10;C595 418 576 409 563 406 C544 421 518 449 507 466&#10;L507 403 C537 357 566 324 592 294 Z" />
+      <path fill="#02235C" d="M592 294 C554 335 526 369 507 404 L507 480&#10;C504 505 478 529 455 558 C404 618 381 680 381 742 C381 819 431 897 503 952&#10;C453 901 414 827 412 769 C407 704 439 644 471 600&#10;C508 552 548 511 576 475 C591 453 597 430 581 417 L563 406 L541 430 L541 349 Z" />
+      <path fill="url(#wing-face)" d="M592 294 C536 320 459 383 410 454 C370 513 344 585 350 669&#10;C350 682 350 692 352 704 C373 697 381 675 381 649 L381 608&#10;C381 577 402 554 424 534 C461 501 482 456 510 412&#10;C534 375 563 331 592 294 Z" />
+      <path fill="url(#wing-stripe)" d="M497 416 L497 442 C492 469 484 492 482 518 L482 541&#10;C454 575 429 606 415 645 C406 670 409 688 399 710&#10;C386 735 386 764 392 794 C381 768 378 742 381 714&#10;C386 685 399 655 403 633 C409 602 431 577 452 554 L482 518 L482 430 Z" />
+      <path fill="url(#wing-node)" d="M563 406 C573 410 583 419 589 430 C572 451 551 472 540 490&#10;C531 506 525 513 515 516 C507 519 506 513 507 502 L507 485&#10;C508 465 540 431 563 406 Z" />
+      <path fill="url(#wing-node)" d="M415 504 C416 484 438 466 448 455 L482 418 L482 461&#10;C467 475 447 488 447 508 L447 544 C447 555 439 562 431 562&#10;C421 562 414 553 414 543 Z" />
+      <path fill="#0757AA" d="M482 415 C470 432 455 446 448 463 L448 499 L482 461 Z" />
+      <circle cx="497" cy="415" r="15.8" fill="url(#pale-dot)" />
+      <circle cx="431.5" cy="504.5" r="16.2" fill="url(#pale-dot)" />
+      <circle cx="561.5" cy="261.5" r="17.6" fill="url(#orange-dot)" />
+    </g>
+  </defs>
+  <g id="circuit-wings">
+    <use xlink:href="#left-wing" />
+    <use xlink:href="#left-wing" transform="translate(1414 0) scale(-1 1)" />
+  </g>
+  <g id="flame" clip-path="url(#flame-clip)">
+    <use xlink:href="#flame-outline" fill="url(#outer-gold)" />
+    <path fill="url(#inner-gold)" d="M707 259 C673 310 628 355 614 386 C602 411 611 439 599 474&#10;C579 533 519 584 477 649 C451 688 441 727 441 769&#10;C441 858 524 971 658 1019 L707 1028 758 1019&#10;C889 971 973 858 973 769 C973 727 963 688 937 649&#10;C895 584 835 533 815 474 C803 439 812 411 800 386&#10;C786 355 741 310 707 260 Z" />
+    <path fill="url(#lower-flame)" d="M512 680 C492 713 476 742 478 790 C476 866 543 960 617 1001&#10;L658 1019 L707.5 1027 L758 1019 L797 1001&#10;C871 960 938 866 936 790 C938 742 922 713 902 680&#10;C858 743 761 819 707 883 C653 819 556 743 512 680 Z" />
+    <path fill="url(#lower-tip)" d="M535 872 C554 918 590 963 617 1001 L658 1019 C646 981 612 930 535 872 Z&#10;M879 872 C860 918 824 963 797 1001 L758 1019 C770 981 802 930 879 872 Z" />
+    <path fill="url(#ember)" d="M707 372 C659 431 609 503 561 567 C527 614 511 653 511 698&#10;C511 757 554 790 617 834 C663 866 693 905 707.5 947&#10;C722 905 752 866 798 834 C861 790 904 757 904 698 C904 653 888 614 854 567&#10;C806 503 755 431 707 372 Z" />
+    <path fill="url(#gold-ring)" d="M707 450 C669 496 612 559 579 609 C557 643 549 670 552 698&#10;C555 745 590 772 626 800 C674 840 698 859 707.5 882&#10;C717 859 741 840 789 800 C825 772 860 745 863 698&#10;C866 670 858 643 836 609 C803 559 745 496 707 450 Z" />
+    <path fill="url(#core)" d="M707 518 C678 550 644 593 619 625 C594 658 589 692 610 726&#10;C633 761 675 788 707.5 821 C740 788 782 761 805 726&#10;C826 692 821 658 796 625 C771 593 737 550 707 518 Z" />
+    <ellipse cx="707.5" cy="672.5" rx="64.8" ry="67.3" fill="url(#core-orb)" />
+  </g>
+</svg>
