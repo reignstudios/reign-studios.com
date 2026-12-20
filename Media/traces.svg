@@ -1,0 +1,25 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 380">
+  <defs>
+    <g id="side" fill="none" stroke="#2864c9">
+    <path d="M0 111H214l91 -91H695"/><circle cx="695" cy="20" r="3"/>
+    <path d="M0 125H288l84 -84H622"/><circle cx="622" cy="41" r="3"/>
+    <path d="M0 139H362l77 -77H549"/><circle cx="549" cy="62" r="3"/>
+    <path d="M0 153H261l70 -70H633"/><circle cx="633" cy="83" r="3"/>
+    <path d="M0 167H335l63 -63H560"/><circle cx="560" cy="104" r="3"/>
+    <path d="M0 181H409l56 -56H644"/><circle cx="644" cy="125" r="3"/>
+    <path d="M0 195H308l49 -49H571"/><circle cx="571" cy="146" r="3"/>
+    <path d="M0 209H382l42 -42H655"/><circle cx="655" cy="167" r="3"/>
+    <path d="M0 188H316l0 0H582"/><circle cx="582" cy="188" r="3"/>
+    <path d="M0 167H341l42 42H666"/><circle cx="666" cy="209" r="3"/>
+    <path d="M0 181H401l49 49H593"/><circle cx="593" cy="230" r="3"/>
+    <path d="M0 195H286l56 56H677"/><circle cx="677" cy="251" r="3"/>
+    <path d="M0 209H346l63 63H604"/><circle cx="604" cy="272" r="3"/>
+    <path d="M0 223H406l70 70H688"/><circle cx="688" cy="293" r="3"/>
+    <path d="M0 237H291l77 77H615"/><circle cx="615" cy="314" r="3"/>
+    <path d="M0 251H351l84 84H542"/><circle cx="542" cy="335" r="3"/>
+    <path d="M0 265H236l91 91H626"/><circle cx="626" cy="356" r="3"/>
+    </g>
+  </defs>
+  <use href="#side"/>
+  <use href="#side" transform="translate(1600) scale(-1 1)"/>
+</svg>
