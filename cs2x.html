@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>CS2X · Reign Studios</title>
+    <meta name="description" content="Translate C# to C, JavaScript, Java, Python, or BrightScript and write GPU shaders in C# for Direct3D, Vulkan, OpenGL, OpenGL ES, and Metal.">
+    <link rel="icon" href="Media/Logo.svg">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="compiler cs2x">
+    <header>
+        <a href="index.html#projects">← Reign Studios projects</a>
+        <h1>CS2X</h1>
+        <p>CS2X makes C# extremely portable. Write a focused subset of C# for microcontrollers, legacy hardware, browsers, and GPU shaders.</p>
+        <nav aria-label="CS2X resources">
+            <a href="https://github.com/reignstudios/CS2X">GitHub</a>
+            <a href="https://github.com/reignstudios/CS2X/blob/HEAD/DOCS.md">Documentation</a>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h2>How CS2X differs from standard C#</h2>
+            <p>CS2X uses the Roslyn C# compiler to read your source, then translates it into the target language. You can use familiar features such as generics, extension methods, delegates, and virtual methods, with a few important differences.</p>
+            <ul>
+                <li><strong>Source dependencies.</strong> CS2X needs the source for your application and its C# dependencies. A compiled .NET DLL alone won’t work.</li>
+                <li><strong>Interfaces.</strong> Use interfaces as method parameters or generic constraints. CS2X generates a version of the method for each concrete type you pass in. You can’t cast to an interface or store one in a field.</li>
+                <li><strong>Properties.</strong> Auto-properties compile to fields. Getters and setters with bodies compile to methods.</li>
+                <li><strong>Language features.</strong> The subset excludes <code>async</code>/<code>await</code>, LINQ, lambdas, and records. Local functions can capture variables when you need a closure.</li>
+                <li><strong>Platform APIs.</strong> Each target has its own core library. CS2X flags unsupported features at compile time, such as pointer operations in code targeting JavaScript.</li>
+            </ul>
+        </section>
+        <section>
+            <h2>Portability beyond .NET</h2>
+            <p>With CS2X, you can share the same C# calculations between a browser and a microcontroller. Compile them to JavaScript for the browser and to C89 for the board’s C compiler. Neither device needs a .NET installation.</p>
+            <p>On embedded and legacy systems, you can keep string literals in ROM to save RAM and place fields in specific memory pools. CS2X can even accommodate processors where a byte is 16 bits wide.</p>
+        </section>
+        <section>
+            <h2>CS2X Micro</h2>
+            <p><strong>CS2X Micro runs without a garbage collector.</strong> It’s a smaller runtime for the C89+ target, designed for devices with very little memory and applications that need direct control over when memory is released.</p>
+            <p>Use <code>CS2X.CoreLib.C.Micro</code> in place of <code>CS2X.CoreLib.C</code>. You still allocate objects with <code>new</code>, but your code must call <code>GC.Free(obj)</code> after the last use. Letting a reference go out of scope won’t reclaim the memory.</p>
+            <p>For example, you can allocate a sample buffer once at startup, reuse it for every audio frame, and free it when playback stops. This keeps allocation and cleanup out of the audio loop.</p>
+        </section>
+        <section>
+            <h2>Emitter targets</h2>
+            <dl>
+                <dt>C89+ · <code>cs2x App</code></dt>
+                <dd>Build with the first available C compiler. To generate only the C source, use <code>cs2x App --output-type exe-source</code>.</dd>
+                <dt>JavaScript · <code>cs2x App -c js</code></dt>
+                <dd>Generate JavaScript for browsers and other JavaScript hosts.</dd>
+                <dt>Java · <code>cs2x App -c javac</code></dt>
+                <dd>Generate Java source and build App.jar with JDK 25 or later.</dd>
+                <dt>Python · <code>cs2x App -c cpython --run</code></dt>
+                <dd>Generate Python 3 source and run it with CPython.</dd>
+                <dt>BrightScript · <code>cs2x App -c brightscript</code></dt>
+                <dd>Generate BrightScript and package a Roku channel.</dd>
+            </dl>
+        </section>
+        <section>
+            <h2>Writing GPU shaders in C#</h2>
+            <p>For a textured mesh, write a C# class that derives from <code>CS2X.Shader</code> and mark it with <code>[ShaderEmit]</code>. Use a <code>[Vertex]</code> method to transform each vertex and pass along texture coordinates. Use a <code>[Pixel]</code> method to sample the texture and return a color.</p>
+            <p>For a project named <code>Shaders</code>, use <code>-c</code> to choose the shader compiler and <code>--target</code> to select the graphics API and version. The GPU runs the compiled shader without a .NET runtime.</p>
+            <dl>
+                <dt>HLSL for Direct3D 11</dt>
+                <dd><code>cs2x Shaders -c fxc --target d3d-11</code></dd>
+                <dt>HLSL to SPIR-V for Vulkan 1.2</dt>
+                <dd><code>cs2x Shaders -c dxc --target vulkan-1.2</code></dd>
+                <dt>GLSL for OpenGL 3.3</dt>
+                <dd><code>cs2x Shaders -c driver --target opengl-3.3</code></dd>
+                <dt>GLSL ES for OpenGL ES 3.0 and WebGL 2</dt>
+                <dd><code>cs2x Shaders -c driver --target gles-3.0</code></dd>
+                <dt>GLSL to SPIR-V for Vulkan 1.0</dt>
+                <dd><code>cs2x Shaders -c glslc --target vulkan-1.0</code></dd>
+                <dt>Metal Shading Language for Metal 2.3</dt>
+                <dd><code>cs2x Shaders -c metal --target metal-2.3</code></dd>
+            </dl>
+        </section>
+        <section>
+            <h2>When can it match C?</h2>
+            <p>On the C target, a filter that processes samples in a preallocated buffer can compile to the same instructions as handwritten C. Keeping allocations out of the loop helps it reach the same speed. Script and shader performance depends on the host runtime or GPU compiler.</p>
+        </section>
+        <section>
+            <h2>CS2X or IL2X?</h2>
+            <p>Choose CS2X when you can tailor your C# source to the target’s rules. If you already have compiled .NET libraries or need broader .NET runtime behavior, <a href="il2x.html">IL2X</a> starts from the IL in those assemblies.</p>
+        </section>
+    </main>
+    <footer>© 2026 Andrew and Philip Witte · All rights reserved</footer>
+</body>
+</html>

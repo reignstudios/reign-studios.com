@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>IL2X · Reign Studios</title>
+    <meta name="description" content="Compile .NET assemblies to portable C and learn how IL2X handles runtime services, native performance, LLVM, and Java.">
+    <link rel="icon" href="Media/Logo.svg">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="compiler il2x">
+    <header>
+        <a href="index.html#projects">← Reign Studios projects</a>
+        <h1>IL2X</h1>
+        <p>IL2X brings C# to more platforms with native code that can run as fast as handwritten C. It compiles .NET IL ahead of time through portable C or LLVM.</p>
+        <nav aria-label="IL2X resources">
+            <a href="https://github.com/reignstudios/IL2X">GitHub</a>
+            <a href="https://github.com/reignstudios/IL2X/blob/HEAD/DOCS.md">Documentation</a>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h2>From C# to a native executable</h2>
+            <p>IL2X reads .NET assemblies and translates the IL into C, LLVM IR or JVM IL. The vendor’s compiler can then build a native executable for the board.</p>
+            <p>Because IL2X starts from IL, it can also process compatible compiled libraries. Their APIs and runtime features must be available on the target. A dependency on a desktop windowing system, for example, still needs a replacement on a board without one.</p>
+        </section>
+        <section>
+            <h2>What runs on the device</h2>
+            <p>A .NET runtime manages objects, reclaims memory, dispatches virtual calls, and handles exceptions. On a typical desktop, a just-in-time compiler also translates IL into machine code as methods run.</p>
+            <p>IL2X moves compilation to build time. Its native build links the application with IL2X’s core library and runtime support in a single binary. The device can run it without a separate .NET installation or a just-in-time compiler. The C backend uses PortableGC by default.</p>
+        </section>
+        <section>
+            <h2>Emitter targets</h2>
+            <dl>
+                <dt>C · <code>il2x publish App.dll</code></dt>
+                <dd>By default, IL2X generates portable C and builds it with the first available C compiler. To choose Clang, use <code>il2x publish App.dll --compiler clang</code>.</dd>
+                <dt>LLVM · <code>il2x publish App.dll --compiler llvm</code></dt>
+                <dd>Generate LLVM IR and compile it to native code with Clang. This backend is in development.</dd>
+                <dt>Java · <code>il2x publish App.dll --compiler javac</code></dt>
+                <dd>Package JVM class files in a JAR for Java 17 by default. This backend is in development and supports a subset of .NET without unsafe code.</dd>
+            </dl>
+        </section>
+        <section>
+            <h2>When can it match C?</h2>
+            <p>For a loop that mixes audio samples, the C compiler can inline calls, keep values in registers, and vectorize arithmetic just as it can with handwritten C. When both versions produce equivalent machine code, they can run at the same speed. Allocations, garbage collection, and virtual calls can change that result.</p>
+        </section>
+        <section>
+            <h2>IL2X or CS2X?</h2>
+            <p>Choose IL2X to bring existing .NET assemblies to a new platform. Choose <a href="cs2x.html">CS2X</a> when you control the C# source and want to target a specific environment, such as a browser or a GPU shader stage.</p>
+        </section>
+    </main>
+    <footer>© 2026 Andrew and Philip Witte · All rights reserved</footer>
+</body>
+</html>

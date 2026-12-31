@@ -24,18 +24,18 @@
         </nav>
     </header>
     <main>
-        <h2>Projects</h2>
+        <h2 id="projects">Projects</h2>
         <div class="projects">
             <article>
                 <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="7" y="7" width="18" height="18" rx="3"/><path d="M12 12h8v8h-8zM12 3v4m8-4v4m-8 18v4m8-4v4M3 12h4m-4 8h4m18-8h4m-4 8h4"/></svg>
-                <h3><a href="https://github.com/reignstudios/IL2X">IL2X</a></h3>
-                <p>IL2X is an ahead-of-time compiler for .NET IL. Its backends include C (primarily C89) and LLVM. It produces a single native binary for systems where official .NET runtimes are unavailable or impractical.</p>
+                <h3><a href="il2x.html">IL2X</a></h3>
+                <p>IL2X compiles .NET IL ahead of time. Its C backend targets C89 and can produce a single native binary for systems where official .NET runtimes are unavailable or impractical. LLVM and Java backends are in development.</p>
                 <p>It supports a wide range of C compilers, with a focus on performance and portability across legacy and embedded systems.</p>
             </article>
             <article>
                 <svg viewBox="0 0 32 32" aria-hidden="true"><path d="m10 9-7 7 7 7m12-14 7 7-7 7M19 5l-6 22"/></svg>
-                <h3><a href="https://github.com/reignstudios/CS2X">CS2X</a></h3>
-                <p>CS2X transpiles a carefully restricted subset of C# into C89, JavaScript, Java, Python, HLSL, GLSL, and other languages.</p>
+                <h3><a href="cs2x.html">CS2X</a></h3>
+                <p>CS2X translates a subset of C# into C89+, JavaScript, Java, Python, or BrightScript. Write GPU shaders in C# and generate HLSL, GLSL, GLSL ES, or Metal Shading Language.</p>
                 <p>It’s designed for high performance on embedded devices, in shaders and compute kernels, and on specialized platforms where full .NET is unnecessary or unavailable.</p>
             </article>
             <article>
@@ -44,6 +44,19 @@
                 <p>Build UIs and game engines in C# with .NET or CS2X. Orbital provides a common API for graphics, video, audio, and input across desktop, mobile, web, IoT, legacy, and embedded systems.</p>
                 <p>Backends include DirectX, OpenGL, Vulkan, Metal, and older or specialized APIs. Write shaders and DSP effects in C# via CS2X. Orbital is designed to compile with IL2X.</p>
             </article>
+            <article class="ez">
+                <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M14 7H3v18h11M3 16h9M18 7h11L18 25h11"/></svg>
+                <h3><a href="https://ez-lang.com/">Ez</a></h3>
+                <p>Ez compiles to C and gives you explicit control over data ownership, memory layout, and when temporary objects are freed.</p>
+                <p>Its built-in entity component system lets you group data into reusable aspects and process every entity that shares them in a single loop.</p>
+            </article>
+            <article class="godot">
+                <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 10v6M7 21v-5h18v5"/><rect x="12" y="2" width="8" height="8" rx="2"/><rect x="3" y="21" width="8" height="8" rx="2"/><rect x="21" y="21" width="8" height="8" rx="2"/></svg>
+                <h3><a href="https://github.com/reignstudios/GodotIL2X">GodotIL2X</a></h3>
+                <p>GodotIL2X adds C# scripting to the standard Godot 4.8 editor through GDExtension. Attach C# scripts to nodes, edit properties in the inspector, and call your code from GDScript.</p>
+                <p>Choose .NET, self-contained .NET, Native AOT, or IL2X. With IL2X, your C# compiles to a native library that runs without .NET.</p>
+            </article>
+            <div class="placeholder" aria-hidden="true"></div>
         </div>
         <section class="sponsor" aria-labelledby="sponsor-heading">
             <h2 id="sponsor-heading">Sponsor</h2>
